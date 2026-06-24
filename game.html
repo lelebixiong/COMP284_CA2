@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="utf-8">
+    <title>Submarine Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="game.js"></script>
+</head>
+<body>
+    <h1>Submarine Game</h1>
+
+    <p>
+        Setup phase: type 5-9, o, u or k in the setup box, then click a board cell.<br>
+        Game phase: type w, a, s or d in the move box, then press Move.
+    </p>
+
+    <p id="message"></p>
+    <p id="status"></p>
+    <p id="result"></p>
+
+    <div class="controls">
+        <label for="setupInput">Setup input (5-9, o, u, k):</label>
+        <input type="text" id="setupInput">
+        <button id="finishSetupButton">Finish setup phase</button>
+    </div>
+
+    <div class="controls">
+        <label for="moveInput">Move input (w, a, s, d):</label>
+        <input type="text" id="moveInput">
+        <button id="moveButton">Move</button>
+        <button id="endButton">End game</button>
+    </div>
+
+    <div id="board"></div>
+
+    <div class="legend">
+        <div class="legendItem">
+            <img src="images/battery.png" alt="Battery">
+            <p>Fuel battery (5-9)</p>
+        </div>
+
+        <div class="legendItem">
+            <img src="images/obstacle.png" alt="Obstacle">
+            <p>Obstacle (o)</p>
+        </div>
+
+        <div class="legendItem">
+            <img src="images/killer.png" alt="Killer submarine">
+            <p>Killer submarine (k)</p>
+        </div>
+
+        <div class="legendItem">
+            <img src="images/player.png" alt="Player submarine">
+            <p>Player submarine (u)</p>
+        </div>
+    </div>
+
+    <noscript>
+        Your browser does not support JavaScript or JavaScript is disabled.
+    </noscript>
+</body>
+</html>
